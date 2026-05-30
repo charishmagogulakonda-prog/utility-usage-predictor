@@ -1,0 +1,5 @@
+# Type this in command prompt (or create file manually)
+echo venv/ > .gitignore
+echo __pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
+echo .vscode/ >> .gitignore
